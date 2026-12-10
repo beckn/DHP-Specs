@@ -1,6 +1,6 @@
 {
   "@context": {
-    "hpa": "https://schema.beckn.io/HealthParticipant#",
+    "hpa": "https://schema.nfh.global/HealthParticipant#",
     "rdfs": "http://www.w3.org/2000/01/rdf-schema#"
   },
   "@graph": [

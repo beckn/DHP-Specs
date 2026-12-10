@@ -2,7 +2,7 @@
   "_comment": "UC2 camp engagement — per-patient cash payment at counter, camp ledger reference",
   "context": {
     "action": "on_confirm",
-    "schemaContext": ["https://schema.beckn.io/HealthConsideration/v2.1/context.jsonld"]
+    "schemaContext": ["https://schema.nfh.global/HealthConsideration/v2.1/context.jsonld"]
   },
   "message": {
     "contract": {

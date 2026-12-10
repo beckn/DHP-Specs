@@ -1,5 +1,5 @@
 openapi: 3.1.1
-$id: "https://schema.beckn.io/HealthReferral/v2.1/attributes.yaml"
+$id: "https://schema.nfh.global/HealthReferral/v2.1/attributes.yaml"
 info:
   title: HealthReferral Schema
   version: "2.1.0"
@@ -28,14 +28,14 @@ components:
         - health-service
         - referral
         - contract
-      x-beckn-extends: "https://schema.beckn.io/ServiceCoordination/v2.1/attributes.yaml#/components/schemas/ServiceCoordination"
+      x-beckn-extends: "https://schema.nfh.global/ServiceCoordination/v2.1/attributes.yaml#/components/schemas/ServiceCoordination"
       x-jsonld:
-        "@context": "https://schema.beckn.io/HealthReferral/v2.1/context.jsonld"
+        "@context": "https://schema.nfh.global/HealthReferral/v2.1/context.jsonld"
         "@type": "hrf:HealthReferral"
       required:
         - targetCriteria
       allOf:
-        - $ref: "https://schema.beckn.io/ServiceCoordination/v2.1/attributes.yaml#/components/schemas/ServiceCoordination"
+        - $ref: "https://schema.nfh.global/ServiceCoordination/v2.1/attributes.yaml#/components/schemas/ServiceCoordination"
         # Health-specific lifecycle conditional requirements. Each if/then is a
         # separate allOf[] entry — YAML forbids duplicate if/then keys at one level.
         - if:
@@ -255,7 +255,7 @@ components:
               description: Labels of prior result Documents in Descriptor.docs[] referenced by the note
               x-jsonld-id: "hrf:rn_priorResultRefs"
         schemeRef:
-          $ref: "https://schema.beckn.io/CodedValue/v2.1/attributes.yaml#/components/schemas/CodedValue"
+          $ref: "https://schema.nfh.global/CodedValue/v2.1/attributes.yaml#/components/schemas/CodedValue"
           description: >
             Government scheme membership for this referral (externally governed CodedValue,
             e.g. PMJAY / a state scheme authority).
@@ -280,7 +280,7 @@ components:
           x-jsonld-id: "hrf:deviation"
           properties:
             reasonCode:
-              $ref: "https://schema.beckn.io/ServiceCoordination/v2.1/attributes.yaml#/components/schemas/DeviationReasonCode"
+              $ref: "https://schema.nfh.global/ServiceCoordination/v2.1/attributes.yaml#/components/schemas/DeviationReasonCode"
               description: >
                 Coded deviation reason. Self-owned CodedValue; default @context is this schema's
                 context.jsonld and @type is DeviationReasonCode. Members use referral-facing names
@@ -311,7 +311,7 @@ components:
         own vocabulary. `code` is a member of that vocabulary. Detecting an unaccepted code
         system is a network edge rule, not a schema constraint.
       allOf:
-        - $ref: "https://schema.beckn.io/CodedValue/v2.1/attributes.yaml#/components/schemas/CodedValue"
+        - $ref: "https://schema.nfh.global/CodedValue/v2.1/attributes.yaml#/components/schemas/CodedValue"
         - type: object
           properties:
             "@type":
@@ -319,7 +319,7 @@ components:
             "@context":
               type: string
               format: uri
-              default: "https://schema.beckn.io/HealthReferral/v2.1/context.jsonld"
+              default: "https://schema.nfh.global/HealthReferral/v2.1/context.jsonld"
 
     Specialty:
       description: >
@@ -328,7 +328,7 @@ components:
         own vocabulary. `code` is a member of that vocabulary. Detecting an unaccepted code
         system is a network edge rule, not a schema constraint.
       allOf:
-        - $ref: "https://schema.beckn.io/CodedValue/v2.1/attributes.yaml#/components/schemas/CodedValue"
+        - $ref: "https://schema.nfh.global/CodedValue/v2.1/attributes.yaml#/components/schemas/CodedValue"
         - type: object
           properties:
             "@type":
@@ -336,7 +336,7 @@ components:
             "@context":
               type: string
               format: uri
-              default: "https://schema.beckn.io/HealthReferral/v2.1/context.jsonld"
+              default: "https://schema.nfh.global/HealthReferral/v2.1/context.jsonld"
 
     SubSpecialty:
       description: >
@@ -345,7 +345,7 @@ components:
         own vocabulary. `code` is a member of that vocabulary. Detecting an unaccepted code
         system is a network edge rule, not a schema constraint.
       allOf:
-        - $ref: "https://schema.beckn.io/CodedValue/v2.1/attributes.yaml#/components/schemas/CodedValue"
+        - $ref: "https://schema.nfh.global/CodedValue/v2.1/attributes.yaml#/components/schemas/CodedValue"
         - type: object
           properties:
             "@type":
@@ -353,4 +353,4 @@ components:
             "@context":
               type: string
               format: uri
-              default: "https://schema.beckn.io/HealthReferral/v2.1/context.jsonld"
+              default: "https://schema.nfh.global/HealthReferral/v2.1/context.jsonld"

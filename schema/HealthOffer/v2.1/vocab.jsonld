@@ -1,6 +1,6 @@
 {
   "@context": {
-    "hof": "https://schema.beckn.io/HealthOffer#",
+    "hof": "https://schema.nfh.global/HealthOffer#",
     "rdfs": "http://www.w3.org/2000/01/rdf-schema#"
   },
   "@graph": [

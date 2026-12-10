@@ -1,5 +1,5 @@
 openapi: 3.1.1
-$id: "https://schema.beckn.io/HealthParticipant/v2.1/attributes.yaml"
+$id: "https://schema.nfh.global/HealthParticipant/v2.1/attributes.yaml"
 info:
   title: HealthParticipant Schema
   version: "2.1.0"
@@ -21,10 +21,10 @@ components:
         - health-service
         - participant
       x-jsonld:
-        "@context": "https://schema.beckn.io/HealthParticipant/v2.1/context.jsonld"
+        "@context": "https://schema.nfh.global/HealthParticipant/v2.1/context.jsonld"
         "@type": "hpa:HealthParticipant"
       allOf:
-        - $ref: "https://schema.beckn.io/ServiceParticipant/v2.1/attributes.yaml#/components/schemas/ServiceParticipant"
+        - $ref: "https://schema.nfh.global/ServiceParticipant/v2.1/attributes.yaml#/components/schemas/ServiceParticipant"
         - type: object
           required:
             - participantRole

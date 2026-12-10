@@ -1,5 +1,5 @@
 {
-  "id": "https://schema.beckn.io/HealthEntitlement/v2.1",
+  "id": "https://schema.nfh.global/HealthEntitlement/v2.1",
   "name": "HealthEntitlement",
   "version": "2.1.0",
   "protocol_version": "2.0",

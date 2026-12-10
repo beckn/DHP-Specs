@@ -1,5 +1,5 @@
 openapi: 3.1.1
-$id: "https://schema.beckn.io/HealthContract/v2.1/attributes.yaml"
+$id: "https://schema.nfh.global/HealthContract/v2.1/attributes.yaml"
 info:
   title: HealthContract Schema
   version: "2.1.0"
@@ -21,12 +21,12 @@ components:
         - health
         - health-service
         - contract
-      x-beckn-extends: "https://schema.beckn.io/ServiceContract/v2.1/attributes.yaml#/components/schemas/ServiceContract"
+      x-beckn-extends: "https://schema.nfh.global/ServiceContract/v2.1/attributes.yaml#/components/schemas/ServiceContract"
       x-jsonld:
-        "@context": "https://schema.beckn.io/HealthContract/v2.1/context.jsonld"
+        "@context": "https://schema.nfh.global/HealthContract/v2.1/context.jsonld"
         "@type": "hct:HealthContract"
       allOf:
-        - $ref: "https://schema.beckn.io/ServiceContract/v2.1/attributes.yaml#/components/schemas/ServiceContract"
+        - $ref: "https://schema.nfh.global/ServiceContract/v2.1/attributes.yaml#/components/schemas/ServiceContract"
         # Referral wiring: when this booking is the downstream (T2) leg of a referral
         # (coordinationRef present), the declared consent must be carried so the
         # referred provider sees the consent basis at booking. Enforced conditionally
@@ -151,7 +151,7 @@ components:
             - purposeOfCollection
           properties:
             consentClass:
-              $ref: "https://schema.beckn.io/CodedValue/v2.1/attributes.yaml#/components/schemas/CodedValue"
+              $ref: "https://schema.nfh.global/CodedValue/v2.1/attributes.yaml#/components/schemas/CodedValue"
               description: >
                 Declared consent basis class (self-owned CodedValue; members A / B / C as
                 defined by HealthReferral). Optional — carried on T2 so the referred

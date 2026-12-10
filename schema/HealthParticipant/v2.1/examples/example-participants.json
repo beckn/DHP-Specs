@@ -2,7 +2,7 @@
   "_comment": "Three participants in a UC1 diagnostic engagement: patient, specialist, field worker",
   "context": {
     "action": "on_confirm",
-    "schemaContext": ["https://schema.beckn.io/HealthParticipant/v2.1/context.jsonld"]
+    "schemaContext": ["https://schema.nfh.global/HealthParticipant/v2.1/context.jsonld"]
   },
   "message": {
     "contract": {

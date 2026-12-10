@@ -2,7 +2,7 @@
   "_comment": "UC0 procurement — HealthEntitlement issued on confirm (1000 AI cough analyses)",
   "context": {
     "action": "on_confirm",
-    "schemaContext": ["https://schema.beckn.io/HealthEntitlement/v2.1/context.jsonld"]
+    "schemaContext": ["https://schema.nfh.global/HealthEntitlement/v2.1/context.jsonld"]
   },
   "message": {
     "contract": {

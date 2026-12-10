@@ -1,9 +1,9 @@
 {
   "@context": {
     "schema": "https://schema.org/",
-    "beckn": "https://schema.beckn.io/",
-    "hpa": "https://schema.beckn.io/HealthParticipant#",
-    "sp": "https://schema.beckn.io/ServiceParticipant#",
+    "beckn": "https://schema.nfh.global/",
+    "hpa": "https://schema.nfh.global/HealthParticipant#",
+    "sp": "https://schema.nfh.global/ServiceParticipant#",
     "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
 
     "HealthParticipant": "hpa:HealthParticipant",

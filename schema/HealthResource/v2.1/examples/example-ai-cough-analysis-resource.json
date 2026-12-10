@@ -2,7 +2,7 @@
   "_comment": "AI cough analysis resource (DIAGNOSTIC_ANALYTICS)",
   "context": {
     "action": "on_discover",
-    "schemaContext": ["https://schema.beckn.io/HealthResource/v2.1/context.jsonld"]
+    "schemaContext": ["https://schema.nfh.global/HealthResource/v2.1/context.jsonld"]
   },
   "message": {
     "catalogs": [{

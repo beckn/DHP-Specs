@@ -2,7 +2,7 @@
   "_comment": "UC2 camp commitment — entitlement with campCommitment sub-object (50-patient eye screening camp)",
   "context": {
     "action": "on_confirm",
-    "schemaContext": ["https://schema.beckn.io/HealthEntitlement/v2.1/context.jsonld"]
+    "schemaContext": ["https://schema.nfh.global/HealthEntitlement/v2.1/context.jsonld"]
   },
   "message": {
     "contract": {

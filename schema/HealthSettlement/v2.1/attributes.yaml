@@ -1,5 +1,5 @@
 openapi: 3.1.1
-$id: "https://schema.beckn.io/HealthSettlement/v2.1/attributes.yaml"
+$id: "https://schema.nfh.global/HealthSettlement/v2.1/attributes.yaml"
 info:
   title: HealthSettlement Schema
   version: "2.1.0"
@@ -21,12 +21,12 @@ components:
         - health
         - health-service
         - settlement
-      x-beckn-extends: "https://schema.beckn.io/ServiceSettlement/v2.1/attributes.yaml#/components/schemas/ServiceSettlement"
+      x-beckn-extends: "https://schema.nfh.global/ServiceSettlement/v2.1/attributes.yaml#/components/schemas/ServiceSettlement"
       x-jsonld:
-        "@context": "https://schema.beckn.io/HealthSettlement/v2.1/context.jsonld"
+        "@context": "https://schema.nfh.global/HealthSettlement/v2.1/context.jsonld"
         "@type": "hst:HealthSettlement"
       allOf:
-        - $ref: "https://schema.beckn.io/ServiceSettlement/v2.1/attributes.yaml#/components/schemas/ServiceSettlement"
+        - $ref: "https://schema.nfh.global/ServiceSettlement/v2.1/attributes.yaml#/components/schemas/ServiceSettlement"
       properties:
         entitlementRef:
           type: string

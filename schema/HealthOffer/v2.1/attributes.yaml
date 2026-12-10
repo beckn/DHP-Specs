@@ -1,5 +1,5 @@
 openapi: 3.1.1
-$id: "https://schema.beckn.io/HealthOffer/v2.1/attributes.yaml"
+$id: "https://schema.nfh.global/HealthOffer/v2.1/attributes.yaml"
 info:
   title: HealthOffer Schema
   version: "2.1.0"
@@ -22,12 +22,12 @@ components:
         - health
         - health-service
         - offer
-      x-beckn-extends: "https://schema.beckn.io/ServiceOffer/v2.1/attributes.yaml#/components/schemas/ServiceOffer"
+      x-beckn-extends: "https://schema.nfh.global/ServiceOffer/v2.1/attributes.yaml#/components/schemas/ServiceOffer"
       x-jsonld:
-        "@context": "https://schema.beckn.io/HealthOffer/v2.1/context.jsonld"
+        "@context": "https://schema.nfh.global/HealthOffer/v2.1/context.jsonld"
         "@type": "hof:HealthOffer"
       allOf:
-        - $ref: "https://schema.beckn.io/ServiceOffer/v2.1/attributes.yaml#/components/schemas/ServiceOffer"
+        - $ref: "https://schema.nfh.global/ServiceOffer/v2.1/attributes.yaml#/components/schemas/ServiceOffer"
       required:
         - healthServiceType
         - offerType
