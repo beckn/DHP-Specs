@@ -1,6 +1,6 @@
 {
   "@context": {
-    "hr": "https://schema.beckn.io/HealthResource#",
+    "hr": "https://schema.nfh.global/HealthResource#",
     "rdfs": "http://www.w3.org/2000/01/rdf-schema#"
   },
   "@graph": [

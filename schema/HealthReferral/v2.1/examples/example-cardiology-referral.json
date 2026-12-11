@@ -2,7 +2,7 @@
   "_comment": "Complete on_confirm T1 referral contract — Dr. Priya Anand (GP, nominator) referring patient Ravi Kumar to Dr. Mehta (cardiology). Named-target mode (recommendedTargetRef present). The referralNote.artifactRef 'referralnote-001' resolves to the Document in descriptor.docs[] which carries the actual url + mimeType (per manifest §4).",
   "context": {
     "action": "on_confirm",
-    "schemaContext": ["https://schema.beckn.io/HealthReferral/v2.1/context.jsonld"]
+    "schemaContext": ["https://schema.nfh.global/HealthReferral/v2.1/context.jsonld"]
   },
   "message": {
     "contract": {
@@ -45,8 +45,8 @@
         "clinicalUrgencyTier": "URGENT",
         "schemeRef": {"@context": "https://nha.gov.in", "@type": "Scheme", "code": "PMJAY", "display": "Ayushman Bharat PM-JAY"},
         "targetCriteria": {
-          "specialty": {"@context": "https://schema.beckn.io/HealthReferral/v2.1/context.jsonld", "@type": "Specialty", "code": "CARDIOLOGY", "display": "Cardiology"},
-          "subSpecialty": {"@context": "https://schema.beckn.io/HealthReferral/v2.1/context.jsonld", "@type": "SubSpecialty", "code": "INTERVENTIONAL_CARDIOLOGY", "display": "Interventional Cardiology"},
+          "specialty": {"@context": "https://schema.nfh.global/HealthReferral/v2.1/context.jsonld", "@type": "Specialty", "code": "CARDIOLOGY", "display": "Cardiology"},
+          "subSpecialty": {"@context": "https://schema.nfh.global/HealthReferral/v2.1/context.jsonld", "@type": "SubSpecialty", "code": "INTERVENTIONAL_CARDIOLOGY", "display": "Interventional Cardiology"},
           "equipmentNeeds": ["ECHO", "CATH_LAB"],
           "consultationModality": "IN_PERSON"
         },
@@ -57,7 +57,7 @@
           "snapshotAt": "2026-06-14T10:30:00+05:30"
         },
         "consent": {
-          "consentClass": {"@context": "https://schema.beckn.io/HealthReferral/v2.1/context.jsonld", "@type": "ConsentClass", "code": "A", "display": "Explicit, mediated"},
+          "consentClass": {"@context": "https://schema.nfh.global/HealthReferral/v2.1/context.jsonld", "@type": "ConsentClass", "code": "A", "display": "Explicit, mediated"},
           "consentId": "b2c3d4e5-6f70-4a81-9b2c-3d4e5f607182",
           "consentDocRef": "consent-referral-001",
           "patientParticipantId": "participant-subject-ravi-001",

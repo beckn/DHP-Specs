@@ -2,7 +2,7 @@
   "_comment": "UC1 single-patient diagnostic analytics contract (AI cough analysis) — consent is a required sub-object for DIAGNOSTIC_ANALYTICS",
   "context": {
     "action": "on_confirm",
-    "schemaContext": ["https://schema.beckn.io/HealthContract/v2.1/context.jsonld"]
+    "schemaContext": ["https://schema.nfh.global/HealthContract/v2.1/context.jsonld"]
   },
   "message": {
     "contract": {

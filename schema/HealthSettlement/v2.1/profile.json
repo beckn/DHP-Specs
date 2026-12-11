@@ -1,5 +1,5 @@
 {
-  "id": "https://schema.beckn.io/HealthSettlement/v2.1",
+  "id": "https://schema.nfh.global/HealthSettlement/v2.1",
   "name": "HealthSettlement",
   "version": "2.1.0",
   "protocol_version": "2.0",

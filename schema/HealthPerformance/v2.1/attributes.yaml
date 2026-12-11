@@ -1,5 +1,5 @@
 openapi: 3.1.1
-$id: "https://schema.beckn.io/HealthPerformance/v2.1/attributes.yaml"
+$id: "https://schema.nfh.global/HealthPerformance/v2.1/attributes.yaml"
 info:
   title: HealthPerformance Schema
   version: "2.1.0"
@@ -24,12 +24,12 @@ components:
         - health
         - health-service
         - performance
-      x-beckn-extends: "https://schema.beckn.io/ServicePerformance/v2.1/attributes.yaml#/components/schemas/ServicePerformance"
+      x-beckn-extends: "https://schema.nfh.global/ServicePerformance/v2.1/attributes.yaml#/components/schemas/ServicePerformance"
       x-jsonld:
-        "@context": "https://schema.beckn.io/HealthPerformance/v2.1/context.jsonld"
+        "@context": "https://schema.nfh.global/HealthPerformance/v2.1/context.jsonld"
         "@type": "hpe:HealthPerformance"
       allOf:
-        - $ref: "https://schema.beckn.io/ServicePerformance/v2.1/attributes.yaml#/components/schemas/ServicePerformance"
+        - $ref: "https://schema.nfh.global/ServicePerformance/v2.1/attributes.yaml#/components/schemas/ServicePerformance"
         # Conditional field requirements by healthServiceType.
         # Both if/then conditions must live inside allOf[] — YAML does not allow
         # duplicate mapping keys (if, then) at the same schema level.

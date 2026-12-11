@@ -1,6 +1,6 @@
 {
   "@context": {
-    "he": "https://schema.beckn.io/HealthEntitlement#",
+    "he": "https://schema.nfh.global/HealthEntitlement#",
     "rdfs": "http://www.w3.org/2000/01/rdf-schema#"
   },
   "@graph": [

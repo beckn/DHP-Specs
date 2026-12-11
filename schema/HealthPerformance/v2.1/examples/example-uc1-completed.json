@@ -2,7 +2,7 @@
   "_comment": "UC1 — completed AI cough analysis with clinical interpretation",
   "context": {
     "action": "on_status",
-    "schemaContext": ["https://schema.beckn.io/HealthPerformance/v2.1/context.jsonld"]
+    "schemaContext": ["https://schema.nfh.global/HealthPerformance/v2.1/context.jsonld"]
   },
   "message": {
     "contract": {

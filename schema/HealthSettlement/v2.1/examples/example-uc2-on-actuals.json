@@ -2,7 +2,7 @@
   "_comment": "UC2 end-of-camp settlement — on-actuals with entitlement credit-back (42 of 50 seen)",
   "context": {
     "action": "on_update",
-    "schemaContext": ["https://schema.beckn.io/HealthSettlement/v2.1/context.jsonld"]
+    "schemaContext": ["https://schema.nfh.global/HealthSettlement/v2.1/context.jsonld"]
   },
   "message": {
     "contract": {

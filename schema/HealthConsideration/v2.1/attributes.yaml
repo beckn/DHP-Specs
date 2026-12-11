@@ -1,5 +1,5 @@
 openapi: 3.1.1
-$id: "https://schema.beckn.io/HealthConsideration/v2.1/attributes.yaml"
+$id: "https://schema.nfh.global/HealthConsideration/v2.1/attributes.yaml"
 info:
   title: HealthConsideration Schema
   version: "2.1.0"
@@ -23,12 +23,12 @@ components:
         - health
         - health-service
         - consideration
-      x-beckn-extends: "https://schema.beckn.io/ServiceConsideration/v2.1/attributes.yaml#/components/schemas/ServiceConsideration"
+      x-beckn-extends: "https://schema.nfh.global/ServiceConsideration/v2.1/attributes.yaml#/components/schemas/ServiceConsideration"
       x-jsonld:
-        "@context": "https://schema.beckn.io/HealthConsideration/v2.1/context.jsonld"
+        "@context": "https://schema.nfh.global/HealthConsideration/v2.1/context.jsonld"
         "@type": "hcn:HealthConsideration"
       allOf:
-        - $ref: "https://schema.beckn.io/ServiceConsideration/v2.1/attributes.yaml#/components/schemas/ServiceConsideration"
+        - $ref: "https://schema.nfh.global/ServiceConsideration/v2.1/attributes.yaml#/components/schemas/ServiceConsideration"
       properties:
         perPatientAmount:
           type: number

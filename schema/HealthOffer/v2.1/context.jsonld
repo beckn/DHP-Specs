@@ -1,9 +1,9 @@
 {
   "@context": {
     "schema": "https://schema.org/",
-    "beckn": "https://schema.beckn.io/",
-    "hof": "https://schema.beckn.io/HealthOffer#",
-    "sof": "https://schema.beckn.io/ServiceOffer#",
+    "beckn": "https://schema.nfh.global/",
+    "hof": "https://schema.nfh.global/HealthOffer#",
+    "sof": "https://schema.nfh.global/ServiceOffer#",
     "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
 
     "HealthOffer": "hof:HealthOffer",
